@@ -5,6 +5,9 @@ import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { clientEnv } from "@/lib/env.client";
 
+export const dynamic = "force-dynamic";
+const SITE_URL = clientEnv.NEXT_PUBLIC_SITE_URL || "https://crazycraftglobal.com";
+
 export const metadata: Metadata = {
   title: "About",
   description:
@@ -16,7 +19,7 @@ export const metadata: Metadata = {
     description: "Learn how CrazyCraft Global connects importers, wholesalers and retailers with Indian handicrafts for international B2B sourcing.",
     images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "CrazyCraft Global: Indian Handicrafts for Wholesale and Export" }],
   },
-  alternates: { canonical: `${clientEnv.NEXT_PUBLIC_SITE_URL}/about` },
+  alternates: { canonical: `${SITE_URL}/about` },
 };
 
 export default function AboutPage() {
