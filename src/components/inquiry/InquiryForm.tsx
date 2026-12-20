@@ -521,7 +521,7 @@ const filteredCountries =
       <div className="mb-6">
         <TurnstileWidget
           ref={turnstileRef}
-          action={clientEnv.NEXT_PUBLIC_TURNSTILE_ACTION}
+          action={clientEnv.NEXT_PUBLIC_TURNSTILE_ACTION ?? "submit_inquiry"}
           onVerify={(token) => {
             setTurnstileToken(token);
             form.setValue("turnstileToken", token, { shouldValidate: true });
