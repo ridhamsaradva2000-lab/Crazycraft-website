@@ -26,11 +26,6 @@ export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
   alternates: { canonical: SITE_URL },
 };
-    description: SITE_DESCRIPTION,
-    alternates: { canonical: clientEnv.NEXT_PUBLIC_SITE_URL },
-  };
-
-
 const VALUE_STRIP = [
   { label: "OEM / Private Label", description: "Custom branding coordination for qualifying orders" },
   { label: "Custom Packaging", description: "Packing specifications confirmed per order" },
