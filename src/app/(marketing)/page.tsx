@@ -10,6 +10,10 @@ import { safeJsonLd } from "@/lib/seo/jsonLd";
 import { clientEnv } from "@/lib/env.client";
 import { SITE_NAME, SITE_DESCRIPTION } from "@/lib/constants";
 
+export const dynamic = "force-dynamic";
+const SITE_URL = clientEnv.NEXT_PUBLIC_SITE_URL || "https://crazycraftglobal.com";
+
+
 export const metadata: Metadata = {
   title: { absolute: "CrazyCraft Global | B2B Handicraft Exporter from India" },
   openGraph: {
@@ -19,6 +23,10 @@ export const metadata: Metadata = {
     description: SITE_DESCRIPTION,
     images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "CrazyCraft Global: Indian Handicrafts for Wholesale and Export" }],
   },
+  description: SITE_DESCRIPTION,
+  alternates: { canonical: SITE_URL },
+};
+
   description: SITE_DESCRIPTION,
   alternates: { canonical: clientEnv.NEXT_PUBLIC_SITE_URL },
 };
