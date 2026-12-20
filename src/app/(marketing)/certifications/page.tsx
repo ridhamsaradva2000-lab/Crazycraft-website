@@ -4,6 +4,7 @@ import type { Route } from "next";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { clientEnv } from "@/lib/env.client";
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Certifications & Documentation",
