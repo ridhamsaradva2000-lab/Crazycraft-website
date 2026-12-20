@@ -4,6 +4,7 @@ import { Footer } from "@/components/layout/Footer";
 import { ConsentProvider } from "@/lib/consent/ConsentProvider";
 import { ConsentBanner } from "@/components/consent/ConsentBanner";
 import { MetaPixel } from "@/components/consent/MetaPixel";
+export const dynamic = "force-dynamic";
 
 // Deliberately synchronous — no cookies(), no other request-time
 // Dynamic API. ConsentProvider is a Client Component, but wrapping
