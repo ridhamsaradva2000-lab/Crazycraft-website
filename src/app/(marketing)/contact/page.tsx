@@ -5,6 +5,8 @@ import { InquiryForm } from "@/components/inquiry/InquiryForm";
 import { getProductBySlug } from "@/lib/catalog/data";
 import { catalogSlugSchema } from "@/lib/catalog/validations";
 import { clientEnv } from "@/lib/env.client";
+export const dynamic = "force-dynamic";
+const SITE_URL = clientEnv.NEXT_PUBLIC_SITE_URL || "https://crazycraftglobal.com";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -18,8 +20,8 @@ export const metadata: Metadata = {
     images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "CrazyCraft Global: Indian Handicrafts for Wholesale and Export" }],
   },
   alternates: {
-    canonical: `${clientEnv.NEXT_PUBLIC_SITE_URL}/contact`,
-  },
+  canonical: `${SITE_URL}/contact`,
+},
 };
 
 export default async function ContactPage({
