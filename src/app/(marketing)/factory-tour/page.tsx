@@ -4,7 +4,7 @@ import type { Route } from "next";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { clientEnv } from "@/lib/env.client";
-
+export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Production Visits",
   description: "Learn about production and artisan-workshop visit coordination available to CrazyCraft Global buyers, subject to availability.",
